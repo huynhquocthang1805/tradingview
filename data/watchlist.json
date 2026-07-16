@@ -1,0 +1,10 @@
+{
+  "_huong_dan": "Sửa danh sách này theo danh mục bạn theo dõi. 'alerts' là mức cảnh báo giá (VND).",
+  "indices": ["VNINDEX", "VN30", "HNXINDEX"],
+  "stocks": ["FPT", "HPG", "SSI", "MWG", "VCB", "DGC", "HNX:SHS", "UPCOM:ACV"],
+  "alerts": [
+    { "symbol": "FPT", "above": null, "below": null, "note": "sửa mức cảnh báo tại đây" }
+  ],
+  "sectors_focus": ["ngân hàng", "chứng khoán", "thép", "bán lẻ", "công nghệ"],
+  "updated": "2026-07-09"
+}

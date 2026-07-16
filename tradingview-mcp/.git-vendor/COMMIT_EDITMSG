@@ -1,0 +1,10 @@
+Add integrated suggestion layer: candlestick patterns, fundamentals, market regime
+
+- vietnam_service: CANDLE_COLUMNS (23 TradingView scanner patterns, VI names,
+  weights), vn_candle_scan (board scan / single-symbol + OHLC shape reading),
+  vn_fundamentals (core+extended columns, fault-isolated queries),
+  _market_regime (VNINDEX+VN30 -> risk_on/neutral/risk_off),
+  vn_suggest_stocks (45% setup + 30% candles + 25% fundamentals, regime
+  multiplier, news_check handoff to agents)
+- server: register vn_candle_scan, vn_fundamentals, vn_suggest_stocks
+- tests: +15 hermetic tests (225 total pass)

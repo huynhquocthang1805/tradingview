@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 546dc2a2e65b6ea8083a3c45a689f6e399a1df08 Claude <noreply@anthropic.com> 1783582378 +0000	clone: from https://github.com/atilaahmettaner/tradingview-mcp.git
+546dc2a2e65b6ea8083a3c45a689f6e399a1df08 546dc2a2e65b6ea8083a3c45a689f6e399a1df08 Claude <noreply@anthropic.com> 1783582816 +0000	checkout: moving from main to vietnam-ocbs-extension
+546dc2a2e65b6ea8083a3c45a689f6e399a1df08 d3229d5f7ea0454abb00c773dea695c6e1daba9e Thang Huynh <quocthanghuynh180504@gmail.com> 1783583218 +0000	commit: Add Vietnam market support (HOSE/HNX/UPCOM) for OCB Invest — prediction-only
+d3229d5f7ea0454abb00c773dea695c6e1daba9e 72005fb67f54e20e014e1240d01858661c676e88 Thang Huynh <quocthanghuynh180504@gmail.com> 1783628060 +0000	commit: Add integrated suggestion layer: candlestick patterns, fundamentals, market regime

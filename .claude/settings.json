@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "mcp__tradingview__*",
+      "Bash(python scripts/*)",
+      "Bash(python3 scripts/*)",
+      "Bash(uv --directory tradingview-mcp run:*)",
+      "Bash(bash .claude/hooks/*)",
+      "WebSearch"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./**/*credentials*)",
+      "Read(./**/*.pem)",
+      "Read(./**/*.key)",
+      "Bash(curl:*)",
+      "Bash(wget:*)",
+      "Bash(Invoke-WebRequest:*)",
+      "Bash(Invoke-RestMethod:*)",
+      "WebFetch(domain:invest.ocbs.com.vn)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "env": {
+    "PROXY_ENABLED": "false"
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "bash .claude/statusline.sh"
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash .claude/hooks/PreMarket.sh"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "mcp__tradingview__vn_trade_plan",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash .claude/hooks/PostTrade.sh"
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash .claude/hooks/EndOfDay.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

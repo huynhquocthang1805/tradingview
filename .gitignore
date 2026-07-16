@@ -1,0 +1,28 @@
+# ── Khóa API & bí mật — KHÔNG BAO GIỜ commit ─────────────────────
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*
+
+# ── Tệp cục bộ cá nhân ───────────────────────────────────────────
+RISK.local.md
+.claude/settings.local.json
+
+# ── Dữ liệu phiên & nhật ký (cá nhân) ────────────────────────────
+data/journal/*.jsonl
+data/state/*.json
+*.log
+
+# ── Python ───────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# ── Hệ điều hành ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db

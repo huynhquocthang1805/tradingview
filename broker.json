@@ -1,0 +1,34 @@
+{
+  "_comment": "Hồ sơ nền tảng giao dịch — CHỈ THAM CHIẾU, KHÔNG THỰC THI. Tệp này cố ý KHÔNG có trường thông tin đăng nhập/API key nào: hệ thống không bao giờ đặt lệnh.",
+  "broker": {
+    "name": "OCBS — OCB Invest",
+    "market": "vietnam",
+    "boards": ["HOSE", "HNX", "UPCOM"],
+    "urls": {
+      "market_analyze": "https://invest.ocbs.com.vn/mkt-view/market_analyze",
+      "home": "https://invest.ocbs.com.vn"
+    },
+    "currency": "VND",
+    "board_lot": 100,
+    "settlement": "T+2.5",
+    "price_bands_pct": { "HOSE": 7, "HNX": 10, "UPCOM": 15 },
+    "trading_hours_ict": {
+      "ato": "09:00-09:15 (chỉ HOSE)",
+      "morning": "09:00/09:15-11:30",
+      "lunch_break": "11:30-13:00",
+      "afternoon": "13:00-14:30 (UPCOM đến 15:00)",
+      "atc": "14:30-14:45 (HOSE, HNX)",
+      "put_through": "14:45-15:00"
+    }
+  },
+  "execution": {
+    "enabled": false,
+    "mode": "prediction_only",
+    "reason": "Theo yêu cầu người dùng và RISK.md mục 0/7: hệ thống chỉ dự đoán, mọi lệnh do người dùng tự đặt trên OCB Invest."
+  },
+  "data_source": {
+    "mcp_server": "tradingview",
+    "market_code": "vietnam",
+    "notes": "Dữ liệu giá/chỉ báo lấy qua tradingview-mcp (scanner.tradingview.com) — độc lập với OCBS, dùng để dự đoán rồi đối chiếu thủ công trên bảng giá OCB Invest."
+  }
+}

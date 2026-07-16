@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "tradingview": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "tradingview-mcp",
+        "run",
+        "tradingview-mcp"
+      ],
+      "env": {
+        "PROXY_ENABLED": "false"
+      }
+    }
+  }
+}

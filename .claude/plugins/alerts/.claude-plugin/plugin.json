@@ -1,0 +1,8 @@
+{
+  "name": "alerts",
+  "description": "Cảnh báo giá theo watchlist, lịch kinh tế, và liên kết tra cứu OCB Invest (read-only — không tích hợp đặt lệnh)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Thang Huynh"
+  }
+}
